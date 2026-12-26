@@ -1,14 +1,14 @@
-NovaTech accepts major credit cards, debit cards and other payment methods displayed during checkout.
+Noteboom accepts major credit cards, debit cards and other payment methods displayed during checkout.
 
 All payments must be successfully authorized before an order enters processing.
 
-Prices displayed on the NovaTech website are shown in Canadian dollars unless otherwise specified.
+Prices displayed on the Noteboom website are shown in Canadian dollars unless otherwise specified.
 
 Applicable taxes and shipping fees are calculated and displayed before customers confirm their purchases.
 
 Customers are responsible for ensuring that their payment information is accurate and that sufficient funds are available.
 
-NovaTech does not store complete credit card numbers or security codes in its customer support system.
+Noteboom does not store complete credit card numbers or security codes in its customer support system.
 
 Payment information is processed through approved payment service providers.
 

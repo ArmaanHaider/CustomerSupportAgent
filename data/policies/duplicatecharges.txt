@@ -1,4 +1,4 @@
-Customers who believe they have been charged more than once for a single NovaTech order should contact customer support.
+Customers who believe they have been charged more than once for a single Noteboom order should contact customer support.
 
 Customers should provide their order number, payment date and the amounts shown in their payment records.
 
@@ -6,7 +6,7 @@ Support agents must compare the payment records against the order database to de
 
 Some payment methods display temporary authorization holds that may resemble duplicate charges. These holds are not necessarily completed payments and may be released by the financial institution.
 
-If two or more successful charges are confirmed for the same order, NovaTech will arrange a refund for the extra charge.
+If two or more successful charges are confirmed for the same order, Noteboom will arrange a refund for the extra charge.
 
 Refund requests exceeding $100 require human approval.
 

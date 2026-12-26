@@ -1,12 +1,12 @@
-NovaTech collects customer information necessary to process orders, provide support, manage payments and improve its services.
+Noteboom collects customer information necessary to process orders, provide support, manage payments and improve its services.
 
 Collected information may include customer names, email addresses, shipping addresses, order histories and support communications.
 
-Payment transactions are processed through approved third-party payment providers. NovaTech support agents must never request or store complete credit card numbers, card security codes or account passwords.
+Payment transactions are processed through approved third-party payment providers. Noteboom support agents must never request or store complete credit card numbers, card security codes or account passwords.
 
 Customer information may be shared with shipping carriers, payment processors and service providers when necessary to fulfill orders or provide requested services.
 
-NovaTech does not permit customer information to be accessed by unauthorized personnel.
+Noteboom does not permit customer information to be accessed by unauthorized personnel.
 
 Customers may request access to their personal information or ask questions about how their data is handled by contacting customer support.
 

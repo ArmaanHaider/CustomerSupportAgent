@@ -1,0 +1,19 @@
+NovaTech's automated customer support agent must escalate cases that cannot be resolved safely or confidently using approved policies and available order information.
+
+Human approval is mandatory for all refund requests exceeding $100, regardless of the reason for the refund.
+
+The following cases must also be escalated:
+- Disputed or unrecognized payment transactions.
+- Confirmed payment without a corresponding order.
+- Requests for exceptions to published policies.
+- Unverified damage or defect claims.
+- Unresolved lost-package investigations.
+- Privacy complaints or requests involving personal data.
+- Customer complaints involving potential legal or regulatory issues.
+Before escalating, the automated agent should collect the customer's order number, contact information, a description of the issue and relevant supporting evidence.
+
+The agent must explain why the case requires human review and provide a reference number when available.
+
+The agent must never approve restricted refunds or promise outcomes that have not been authorized.
+
+Human representatives are responsible for reviewing escalated cases and communicating final decisions.

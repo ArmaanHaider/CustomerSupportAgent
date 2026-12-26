@@ -1,0 +1,15 @@
+Customers who cannot locate an order confirmation or believe their order was not successfully placed should contact NovaTech support.
+
+Customers must provide the email address used during checkout and any available order reference or payment confirmation.
+
+Support agents should search the order system before suggesting that a customer place another order.
+
+If no order exists, the customer should be advised to verify whether their payment was completed or remains pending.
+
+If payment was successfully collected but no corresponding order appears in the system, the issue must be escalated to a human support representative for investigation.
+
+Customers should not be charged again for an order that may already exist.
+
+If an order is found, support should provide its current status and tracking information where available.
+
+This policy applies to orders missing from customer accounts or confirmation emails, not packages confirmed as lost during transportation.

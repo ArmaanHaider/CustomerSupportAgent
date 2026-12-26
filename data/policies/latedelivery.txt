@@ -1,0 +1,15 @@
+NovaTech provides estimated delivery windows during checkout and in shipping confirmation emails.
+
+If an order has not arrived by the end of its estimated delivery window, customers may contact support to request an investigation.
+
+Customers must provide their order number so the support agent can review the tracking information and contact the carrier when necessary.
+
+A delivery delay does not automatically qualify a customer for a refund or shipping-fee reimbursement.
+
+If the carrier confirms that the package is still in transit, customers should receive an updated estimated delivery date where available.
+
+If the delay becomes significant or the carrier cannot provide reliable information, the case must be escalated to a human support representative.
+
+If the package is eventually delivered, the standard 30-day refund window begins from the actual confirmed delivery date.
+
+NovaTech will communicate investigation updates to affected customers.

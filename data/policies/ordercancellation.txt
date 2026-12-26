@@ -1,0 +1,15 @@
+Customers may request cancellation of their NovaTech orders before the order enters the shipping process.
+
+Orders that have not yet been processed or dispatched may generally be cancelled without additional charges.
+
+Once an order has been dispatched, cancellation is no longer available. Customers must instead follow the standard returns policy after receiving the product.
+
+If a cancellation is successfully approved, the payment is refunded to the original payment method.
+
+Refunds exceeding $100 require human approval before processing.
+
+Customers should provide their order number when requesting cancellation. The support agent must check the current order status before confirming whether cancellation is possible.
+
+Cancellation requests cannot be guaranteed once warehouse processing has started.
+
+If an order cannot be cancelled, the customer should be informed of the available return options and applicable conditions.

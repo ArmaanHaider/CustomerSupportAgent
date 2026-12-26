@@ -1,0 +1,15 @@
+An order is considered unpaid when its payment has not been successfully authorized or confirmed.
+
+Failed payments may occur because of insufficient funds, incorrect payment details, bank restrictions, expired cards or temporary payment-processing issues.
+
+When a payment fails, NovaTech does not process or dispatch the associated order.
+
+Customers may attempt payment again using the same or another accepted payment method.
+
+If a customer's bank account shows a pending transaction despite a failed payment, the customer should contact their financial institution to confirm whether the amount is an authorization hold.
+
+NovaTech support agents must verify the order's payment status before recommending another payment attempt.
+
+If a payment appears to have been collected without a confirmed order, the case must be escalated to a human representative.
+
+Customers should not be asked to share complete card details or banking passwords during investigations.

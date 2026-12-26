@@ -1,0 +1,19 @@
+NovaTech accepts major credit cards, debit cards and other payment methods displayed during checkout.
+
+All payments must be successfully authorized before an order enters processing.
+
+Prices displayed on the NovaTech website are shown in Canadian dollars unless otherwise specified.
+
+Applicable taxes and shipping fees are calculated and displayed before customers confirm their purchases.
+
+Customers are responsible for ensuring that their payment information is accurate and that sufficient funds are available.
+
+NovaTech does not store complete credit card numbers or security codes in its customer support system.
+
+Payment information is processed through approved payment service providers.
+
+If a payment is declined, customers should verify their payment details or contact their financial institution.
+
+Support agents must never request passwords, complete card numbers or card security codes from customers.
+
+Disputed or unrecognized transactions must be escalated to a human support representative.
